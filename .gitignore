@@ -1,0 +1,15 @@
+# Cache local do Playwright (Dados do navegador)
+perfil_ml/
+
+# Ambientes virtuais do Python (caso use)
+venv/
+.venv/
+env/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Pastas de cache do Python
+__pycache__/
+*.pyc
